@@ -1,0 +1,41 @@
+17:08:25.521 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Acer\Downloads\opencart-master\opencart-master\crossbrowsertests.xml
+
+17:08:29.573 [TestNG-tests-1] DEBUG testCases.TC_001_AccountRegistrationTest - application logs started......
+17:08:29.573 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - **** starting TC_001_AccountRegistrationTest  *****
+17:08:29.713 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - Clicked on MyAccount link
+17:08:30.362 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - Clicked on registration link
+17:08:30.362 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - Entering customer details.. 
+17:08:32.491 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - clicked on continue..
+17:08:32.534 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - Validating expected message..
+17:08:32.534 [TestNG-tests-1] DEBUG testCases.TC_001_AccountRegistrationTest - application logs end.......
+17:08:32.534 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - **** finished TC_001_AccountRegistrationTest  *****
+17:08:35.861 [TestNG-tests-1] INFO  testCases.TC_002_LoginTest - **** Starting TC_002_LoginTest  ****
+17:08:35.861 [TestNG-tests-1] DEBUG testCases.TC_002_LoginTest - capturing application debug logs....
+17:08:36.017 [TestNG-tests-1] INFO  testCases.TC_002_LoginTest - clicked on myaccount link on the home page..
+17:08:36.360 [TestNG-tests-1] INFO  testCases.TC_002_LoginTest - clicked on login link under myaccount..
+17:08:36.362 [TestNG-tests-1] INFO  testCases.TC_002_LoginTest - Entering valid email and password..
+17:08:36.612 [TestNG-tests-1] INFO  testCases.TC_002_LoginTest - clicked on ligin button..
+17:09:52.502 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Acer\Downloads\opencart-master\opencart-master\crossbrowsertests.xml"
+17:09:52.806 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Acer\Downloads\opencart-master\opencart-master\crossbrowsertests.xml
+
+17:09:56.061 [TestNG-tests-1] DEBUG testCases.TC_001_AccountRegistrationTest - application logs started......
+17:09:56.061 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - **** starting TC_001_AccountRegistrationTest  *****
+17:09:56.187 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - Clicked on MyAccount link
+17:09:56.645 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - Clicked on registration link
+17:09:56.646 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - Entering customer details.. 
+17:09:58.369 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - clicked on continue..
+17:09:58.401 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - Validating expected message..
+17:09:58.403 [TestNG-tests-1] DEBUG testCases.TC_001_AccountRegistrationTest - application logs end.......
+17:09:58.403 [TestNG-tests-1] INFO  testCases.TC_001_AccountRegistrationTest - **** finished TC_001_AccountRegistrationTest  *****
+17:10:02.323 [TestNG-tests-1] INFO  testCases.TC_002_LoginTest - **** Starting TC_002_LoginTest  ****
+17:10:02.324 [TestNG-tests-1] DEBUG testCases.TC_002_LoginTest - capturing application debug logs....
+17:10:02.418 [TestNG-tests-1] INFO  testCases.TC_002_LoginTest - clicked on myaccount link on the home page..
+17:10:02.936 [TestNG-tests-1] INFO  testCases.TC_002_LoginTest - clicked on login link under myaccount..
+17:10:02.948 [TestNG-tests-1] INFO  testCases.TC_002_LoginTest - Entering valid email and password..
+17:10:03.143 [TestNG-tests-1] INFO  testCases.TC_002_LoginTest - clicked on ligin button..
+17:10:19.635 [TestNG-tests-1] INFO  testCases.TC_004_SearchProductTest -  Starting TC_004_SearchProductTest 
+17:10:20.453 [TestNG-tests-1] INFO  testCases.TC_004_SearchProductTest -  Finished TC_004_SearchProductTest 
+17:10:23.047 [TestNG-tests-1] INFO  testCases.TC_005_AddToCartPageTest -  Starting TC_005_AddToCartPageTest 
+17:10:25.787 [TestNG-tests-1] INFO  testCases.TC_005_AddToCartPageTest -  Finished TC_004_SearchProductTest 
